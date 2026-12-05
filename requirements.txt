@@ -1,0 +1,4 @@
+gradio
+langgraph
+langchain-google-genai
+requests
