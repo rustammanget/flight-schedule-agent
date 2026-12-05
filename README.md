@@ -2,7 +2,8 @@
 
 An AI agent built with **LangGraph** that looks up airline schedules and finds the next flights on a route. It comes with a small web page built with **Gradio**.
 
-![Screenshot](shot1.jpg)
+![Screenshot 1](shot1.jpg)
+![Screenshot 2](shot2.jpg)
 
 ## Why an agent and not a chatbot?
 
